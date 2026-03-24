@@ -1,0 +1,4 @@
+__pycache__/
+.edge-profile/
+dist/
+node_modules/
